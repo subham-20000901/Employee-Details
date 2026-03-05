@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bigContainer">
+       <p>New Employees</p>
+
+    <div id="container">
+        <div class="box1">
+           <label for="name">Enter Name</label><br>
+           <input type="text" id="name" required>
+        </div>
+     
+        <div class="box2">
+           <label for="profession">Enter Profession</label><br>
+           <input type="text" id="profession" required>
+        </div>
+      
+       <div class="box3">
+         <label for="age">Enter Age</label><br>
+         <input type="text" id="age" required>
+       </div>
+        
+    </div>
+     <div class="btnBox">
+         <button id="btn">Add User</button>
+       </div>
+       <div id="message">
+        <p id="error"></p>
+        <p id="success"></p>
+       </div>
+    <div id="container2">
+        <p>Added Employees</p>
+        <p>You have 0 Employees.</p>
+    </div>
+    </div>
+   
+
+    <script src="script.js"></script>
+</body>
+</html>
